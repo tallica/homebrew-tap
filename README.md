@@ -17,6 +17,7 @@ Homebrew will refuse to load its formulae.
 
 | Formula | Description |
 | --- | --- |
+| [`incus-beacon`](Formula/incus-beacon.rb) | Watches OCI registries for newer images of Incus OCI containers |
 | [`incus-compose`](Formula/incus-compose.rb) | Drop-in replacement for docker compose that runs your compose.yaml on Incus |
 | [`lazyincus`](Formula/lazyincus.rb) | Terminal UI for Incus, in the style of lazydocker |
 

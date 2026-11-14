@@ -7,6 +7,10 @@ Entries are grouped by date rather than release version, since this tap is not v
 
 ## [2026-11-14]
 
+### Added
+
+- `incus-beacon`: added formula at `v0.5.1`.
+
 ### Changed
 
 - `lazyincus`: bumped to `v0.17.0`, then `v0.17.1`.
