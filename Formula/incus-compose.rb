@@ -5,23 +5,23 @@ class IncusCompose < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/lxc/incus-compose/releases/download/v1.4.1/incus-compose_1.4.1_darwin_arm64.tar.gz"
-      sha256 "c8a63bfec2aa21dfb7be1678c6ddaf1f7b1eb6fef870a7b0d72fd80fa7aa3904"
+      url "https://github.com/lxc/incus-compose/releases/download/v1.4.2/incus-compose_1.4.2_darwin_arm64.tar.gz"
+      sha256 "dd99aeb732875fa5e2dc3aa170baee509e9e1776f5a81c98cffe80bb1e22f97e"
     end
     on_intel do
-      url "https://github.com/lxc/incus-compose/releases/download/v1.4.1/incus-compose_1.4.1_darwin_amd64.tar.gz"
-      sha256 "11034b663ef427a41bdbefd6f5107e8694c2cb8c21baf3f3cbd0716d63c6086c"
+      url "https://github.com/lxc/incus-compose/releases/download/v1.4.2/incus-compose_1.4.2_darwin_amd64.tar.gz"
+      sha256 "c12693f23bc7085abddff1682541924890ec904a5f3328c12979dcb6dd007b4d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/lxc/incus-compose/releases/download/v1.4.1/incus-compose_1.4.1_linux_arm64.tar.gz"
-      sha256 "5871d21ff7f0c33060bc280e97155249467e130786d3c4de15d99587b11fc56a"
+      url "https://github.com/lxc/incus-compose/releases/download/v1.4.2/incus-compose_1.4.2_linux_arm64.tar.gz"
+      sha256 "6451a0daa4a4cc5e987b93f40a2bdc1569d2fbadca76ebdb5bcf2d8fe2bc78bf"
     end
     on_intel do
-      url "https://github.com/lxc/incus-compose/releases/download/v1.4.1/incus-compose_1.4.1_linux_amd64.tar.gz"
-      sha256 "fc9a25bbe8dada4d0710dc64e6116e2d0ac73e9f08d5a09fc10c04a3128b9cf2"
+      url "https://github.com/lxc/incus-compose/releases/download/v1.4.2/incus-compose_1.4.2_linux_amd64.tar.gz"
+      sha256 "9b0cd9bc0291f3f87853e13ed417222eb69268b712fe5c8af4360e31896b524f"
     end
   end
 
