@@ -5,6 +5,12 @@ All notable changes to this tap will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 Entries are grouped by date rather than release version, since this tap is not versioned software.
 
+## [2026-11-29]
+
+### Added
+
+- `incus-templated`: added formula at `v1.0.0-beta.2`.
+
 ## [2026-11-23]
 
 ### Changed
