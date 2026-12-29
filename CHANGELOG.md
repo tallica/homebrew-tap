@@ -7,6 +7,10 @@ Entries are grouped by date rather than release version, since this tap is not v
 
 ## [2026-12-29]
 
+### Added
+
+- `wklejam` cask: added at `v0.4.0`.
+
 ### Changed
 
 - `incus-compose`: bumped to `v1.5.2`.
