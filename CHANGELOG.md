@@ -10,6 +10,7 @@ Entries are grouped by date rather than release version, since this tap is not v
 ### Added
 
 - `brassy` cask: added at `v0.17.1`.
+- `brassyd`: added formula at `v0.17.1`.
 - `wklejam` cask: added at `v0.4.0`.
 
 ### Changed
