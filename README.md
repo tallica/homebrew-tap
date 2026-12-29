@@ -26,6 +26,7 @@ Homebrew will refuse to load its formulae.
 
 | Cask | Description |
 | --- | --- |
+| [`brassy`](Casks/brassy.rb) | Desktop app for the Brassy self-hosted music server |
 | [`pomodoro`](Casks/pomodoro.rb) | Menu bar timer for the Pomodoro technique |
 | [`wklejam`](Casks/wklejam.rb) | Clipboard manager with encrypted history, search, labels and snippets |
 
