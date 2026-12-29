@@ -9,7 +9,7 @@ Entries are grouped by date rather than release version, since this tap is not v
 
 ### Changed
 
-- `incus-templated`: bumped to `v1.0.0`.
+- `incus-compose`: bumped to `v1.5.2`. - `incus-templated`: bumped to `v1.0.0`.
 
 ## [2026-12-23]
 
