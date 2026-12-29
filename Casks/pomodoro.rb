@@ -1,6 +1,6 @@
 cask "pomodoro" do
-  version "0.3.3"
-  sha256 "1ee3f801a8a15c54520ff6c0e827fd09296fa7f3811f4e76e552369a75385070"
+  version "0.3.4"
+  sha256 "6288517482aa57b34b9cb6fc4d970edc1309869212d91888a267aab2c01dad3a"
 
   url "https://github.com/tallica/pomodoro/releases/download/v#{version}/Pomodoro-v#{version}-macos.zip"
   name "Pomodoro"
