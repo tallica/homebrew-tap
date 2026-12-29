@@ -15,6 +15,7 @@ Entries are grouped by date rather than release version, since this tap is not v
 
 - `incus-compose`: bumped to `v1.5.2`.
 - `incus-templated`: bumped to `v1.0.0`.
+- `wklejam`: bumped to `v0.5.1`.
 
 ## [2026-12-23]
 

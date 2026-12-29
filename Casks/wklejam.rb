@@ -1,6 +1,6 @@
 cask "wklejam" do
-  version "0.4.0"
-  sha256 "defb600f3229447da7048c286b33d6f1861cb0aac20c658b5b18eaacf7d1807f"
+  version "0.5.1"
+  sha256 "c2f8c2fae5049a28fdf31be5e05d18b7b29c349bfbe4f4821b6247b5f37a065e"
 
   url "https://github.com/tallica/wklejam/releases/download/v#{version}/wklejam_#{version}_macos.zip"
   name "wklejam"
