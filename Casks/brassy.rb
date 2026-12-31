@@ -1,8 +1,8 @@
 cask "brassy" do
-  version "0.17.1"
-  sha256 "7c7be378a3f722710f01313000c42aa9c734a717fbd691628889c6b96e1624b2"
+  version "0.18.0"
+  sha256 "f47f119026c0bdf2a1fe7a1a0c49b99a4b5e0c5f695c4795e2f2abad4761d5de"
 
-  url "https://github.com/brassy/brassy/releases/download/v#{version}/Brassy-#{version}-macos-arm64.zip"
+  url "https://github.com/brassy/brassy/releases/download/v#{version}/brassy_#{version}_macos_arm64.zip"
   name "Brassy"
   desc "Desktop app for the Brassy self-hosted music server"
   homepage "https://github.com/brassy/brassy"

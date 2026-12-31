@@ -9,6 +9,7 @@ Entries are grouped by date rather than release version, since this tap is not v
 
 ### Changed
 
+- `brassy` cask: bumped to `v0.18.0`.
 - `brassyd`: bumped to `v0.18.0`.
 - `wklejam`: bumped to `v0.6.0`.
 
