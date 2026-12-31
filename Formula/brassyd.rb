@@ -5,23 +5,23 @@ class Brassyd < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/brassy/brassy/releases/download/v0.17.1/brassyd_0.17.1_darwin_arm64.tar.gz"
-      sha256 "aac1ddb200b4323e96eddc0478be0da3db2b40d9dc4028e6e97f9f4e4d16d35e"
+      url "https://github.com/brassy/brassy/releases/download/v0.18.0/brassyd_0.18.0_darwin_arm64.tar.gz"
+      sha256 "77ef2571179736daf94ccd9984985d194d9a61947298627ef9d305f7cca42eba"
     end
     on_intel do
-      url "https://github.com/brassy/brassy/releases/download/v0.17.1/brassyd_0.17.1_darwin_amd64.tar.gz"
-      sha256 "1a99bba974d8c0a0c86b7be0296c64d8f567dd228b4e5f481338358ff81e36c5"
+      url "https://github.com/brassy/brassy/releases/download/v0.18.0/brassyd_0.18.0_darwin_amd64.tar.gz"
+      sha256 "5f736049dd452c9d249c19c3a5bdd078884fe2e7c72a423001d3cd3699a4e729"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/brassy/brassy/releases/download/v0.17.1/brassyd_0.17.1_linux_arm64.tar.gz"
-      sha256 "bf6ba860b8682e2922e21877338545bd6489bb98b6f5c1671965fa7aee63e738"
+      url "https://github.com/brassy/brassy/releases/download/v0.18.0/brassyd_0.18.0_linux_arm64.tar.gz"
+      sha256 "b47f6f7faca2e3f1755528ccf60a07f1c7304dd3b7fc216322e5ee34f71ee138"
     end
     on_intel do
-      url "https://github.com/brassy/brassy/releases/download/v0.17.1/brassyd_0.17.1_linux_amd64.tar.gz"
-      sha256 "241efde39b4250ee85ea57e88a4bf0a3b3c78d9dfb319358bafa0b464d826246"
+      url "https://github.com/brassy/brassy/releases/download/v0.18.0/brassyd_0.18.0_linux_amd64.tar.gz"
+      sha256 "408bf9a9a5ad1ceca5282aaf76eec889b67112d569b621584256902d0e46d8ca"
     end
   end
 
