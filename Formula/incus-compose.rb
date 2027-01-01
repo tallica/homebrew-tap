@@ -5,25 +5,27 @@ class IncusCompose < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/lxc/incus-compose/releases/download/v1.5.2/incus-compose_1.5.2_darwin_arm64.tar.gz"
-      sha256 "e0f7675b3004abe49f84de55036c12af3e89885cf740d643237dc22b50de4108"
+      url "https://github.com/lxc/incus-compose/releases/download/v1.5.3/incus-compose_1.5.3_darwin_arm64.tar.gz"
+      sha256 "96fe59def60f478e44709b22f8a4ffd2af6583a89f36f29ccfd3d311e4c151fa"
     end
     on_intel do
-      url "https://github.com/lxc/incus-compose/releases/download/v1.5.2/incus-compose_1.5.2_darwin_amd64.tar.gz"
-      sha256 "9c8a1b2a3a57233c06dedf962ec12ad7c5555f4e41b3e8db71dce9ed1260fa6e"
+      url "https://github.com/lxc/incus-compose/releases/download/v1.5.3/incus-compose_1.5.3_darwin_amd64.tar.gz"
+      sha256 "a835bea7b566846e61e6c83658163d36a9d628f81251c35199906a0ab7bf6371"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/lxc/incus-compose/releases/download/v1.5.2/incus-compose_1.5.2_linux_arm64.tar.gz"
-      sha256 "96c4fe3fcaca1c79644e8a5e7e40a1b2fc6894f66595ed1f6e6c185972740a86"
+      url "https://github.com/lxc/incus-compose/releases/download/v1.5.3/incus-compose_1.5.3_linux_arm64.tar.gz"
+      sha256 "6329574e0827714ca7b6e4337dbbc2b5d367f95289b5b8d990115ebd513b1767"
     end
     on_intel do
-      url "https://github.com/lxc/incus-compose/releases/download/v1.5.2/incus-compose_1.5.2_linux_amd64.tar.gz"
-      sha256 "cf15af8f294ba348c6187fc8423015bd9989dcf926fcdcf61d3010d1794012f7"
+      url "https://github.com/lxc/incus-compose/releases/download/v1.5.3/incus-compose_1.5.3_linux_amd64.tar.gz"
+      sha256 "bb8c1e1ac7af41663aec6136b55167c5f824883316c46cbdfd7222fed28412d7"
     end
   end
+
+  conflicts_with "incus-compose-beta", because: "both install an `incus-compose` binary"
 
   def install
     bin.install "incus-compose"
